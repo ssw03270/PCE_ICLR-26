@@ -8,6 +8,9 @@ SeungWon Seo*, SooBin Lim*, Seongrae Noh*, Haneul Kim, HyeongYeop Kang
 
 Paper Link: [OpenReview](https://openreview.net/forum?id=GODFBZhFcX)
 
+> If you encounter any issues or bugs in the code, please feel free to open an issue in this repository.
+> If my response is delayed, it is likely that I may have overlooked the notification. In urgent cases, you are welcome to contact me directly at ssw03270@korea.ac.kr, and I will review and respond as soon as possible.
+
 ---
 
 ### Repository Structure
